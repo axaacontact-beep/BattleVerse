@@ -1,0 +1,5 @@
+{
+  "name": "BattleVerse Tournaments",
+  "description": "A React application for participating in gaming tournaments, managing your wallet, and climbing the leaderboards. This enhanced version includes fixes, a new leaderboard feature, and improved deposit/withdrawal flows.",
+  "requestFramePermissions": []
+}
